@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/test_diffie_hellman.dir/link.d CMakeFiles/test_diffie_hellman.dir/tests/test_diffie_hellman.cpp.o -o test_diffie_hellman  libdiffie_hellman.a

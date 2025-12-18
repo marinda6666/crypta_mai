@@ -1,0 +1,6 @@
+/home/marinda/Документы/MAI/crypta/cursach/deffihellman/build/CMakeFiles/diffie_hellman.dir
+/home/marinda/Документы/MAI/crypta/cursach/deffihellman/build/CMakeFiles/test_diffie_hellman.dir
+/home/marinda/Документы/MAI/crypta/cursach/deffihellman/build/CMakeFiles/run_all_tests.dir
+/home/marinda/Документы/MAI/crypta/cursach/deffihellman/build/CMakeFiles/test.dir
+/home/marinda/Документы/MAI/crypta/cursach/deffihellman/build/CMakeFiles/edit_cache.dir
+/home/marinda/Документы/MAI/crypta/cursach/deffihellman/build/CMakeFiles/rebuild_cache.dir

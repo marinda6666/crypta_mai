@@ -1,0 +1,2 @@
+/usr/bin/ar qc librc4.a CMakeFiles/rc4.dir/src/rc4.cpp.o
+/usr/bin/ranlib librc4.a

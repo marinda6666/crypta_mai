@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdiffie_hellman.a CMakeFiles/diffie_hellman.dir/src/diffie_hellman.cpp.o CMakeFiles/diffie_hellman.dir/src/rc4.cpp.o
+/usr/bin/ranlib libdiffie_hellman.a

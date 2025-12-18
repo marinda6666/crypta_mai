@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/test_rc4.dir/link.d CMakeFiles/test_rc4.dir/tests/test_rc4.cpp.o -o test_rc4  librc4.a

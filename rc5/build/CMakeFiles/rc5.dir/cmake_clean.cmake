@@ -1,0 +1,16 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/rc5.dir/link.d"
+  "CMakeFiles/rc5.dir/rc5.cpp.o"
+  "CMakeFiles/rc5.dir/rc5.cpp.o.d"
+  "CMakeFiles/rc5.dir/src/cipher_context.cpp.o"
+  "CMakeFiles/rc5.dir/src/cipher_context.cpp.o.d"
+  "CMakeFiles/rc5.dir/src/rc5_cipher.cpp.o"
+  "CMakeFiles/rc5.dir/src/rc5_cipher.cpp.o.d"
+  "rc5"
+  "rc5.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/rc5.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
